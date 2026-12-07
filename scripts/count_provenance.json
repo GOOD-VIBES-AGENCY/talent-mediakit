@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-30T18:53:13+09:00",
+  "retrieved_at": "2026-12-07T18:51:50+09:00",
   "user_agent": "GOOD-VIBES-AGENCY-mediakit/1.0 (+https://goodvibesagency.tokyo/talent-mediakit/)",
   "talents": {
     "kanna": {
@@ -16,8 +16,8 @@
         "source": "https://www.tiktok.com/@mayoichu",
         "method": "tiktok_public_page",
         "status": "updated",
-        "count": 72557,
-        "retrieved_on": "2026-11-30"
+        "count": 72762,
+        "retrieved_on": "2026-12-07"
       }
     },
     "mayu": {
@@ -45,8 +45,8 @@
         "source": "https://www.tiktok.com/@uruuril",
         "method": "tiktok_public_page",
         "status": "updated",
-        "count": 23362,
-        "retrieved_on": "2026-11-30"
+        "count": 23323,
+        "retrieved_on": "2026-12-07"
       }
     },
     "momoka": {
@@ -63,8 +63,8 @@
         "source": "https://tiktok.com/@peach12299",
         "method": "tiktok_public_page",
         "status": "updated",
-        "count": 350328,
-        "retrieved_on": "2026-11-30"
+        "count": 350643,
+        "retrieved_on": "2026-12-07"
       }
     },
     "nana": {
@@ -81,8 +81,8 @@
         "source": "https://www.tiktok.com/@hino.nana",
         "method": "tiktok_public_page",
         "status": "updated",
-        "count": 47372,
-        "retrieved_on": "2026-11-30"
+        "count": 47346,
+        "retrieved_on": "2026-12-07"
       },
       "youtube": {
         "source": "https://m.youtube.com/@hino.nana11",
@@ -92,7 +92,7 @@
         "nominal_face_value": 11400,
         "precision": "公開ページの丸め表示。正確な登録者数の整数ではない。合計はこの表示値を千人未満切り捨てした概数。",
         "status": "approximate",
-        "retrieved_on": "2026-11-30"
+        "retrieved_on": "2026-12-07"
       }
     },
     "oto": {
@@ -109,8 +109,8 @@
         "source": "https://www.tiktok.com/@_00_3yu",
         "method": "tiktok_public_page",
         "status": "updated",
-        "count": 264915,
-        "retrieved_on": "2026-11-30"
+        "count": 264754,
+        "retrieved_on": "2026-12-07"
       }
     },
     "ririka": {
@@ -127,8 +127,8 @@
         "source": "https://www.tiktok.com/@riri_.cony03",
         "method": "tiktok_public_page",
         "status": "updated",
-        "count": 111317,
-        "retrieved_on": "2026-11-30"
+        "count": 111337,
+        "retrieved_on": "2026-12-07"
       }
     },
     "sae": {
@@ -145,8 +145,8 @@
         "source": "https://www.tiktok.com/@saeeoky",
         "method": "tiktok_public_page",
         "status": "updated",
-        "count": 7566,
-        "retrieved_on": "2026-11-30"
+        "count": 7565,
+        "retrieved_on": "2026-12-07"
       }
     },
     "saki": {
@@ -174,8 +174,8 @@
         "source": "https://www.tiktok.com/@yui___12.8",
         "method": "tiktok_public_page",
         "status": "updated",
-        "count": 101239,
-        "retrieved_on": "2026-11-30"
+        "count": 101545,
+        "retrieved_on": "2026-12-07"
       }
     }
   },
